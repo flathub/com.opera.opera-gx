@@ -88,8 +88,8 @@ modules:
         dest-filename: opera-gx.deb
         only-arches:
           - x86_64
-        url: https://get.opera.com/pub/opera_gx/140.0.6074.48/linux/opera-gx-stable_140.0.6074.48_amd64.deb
-        sha256: 4ddc7a22ca95537193f3e288c50fc6c34fa4bace54f4e64d2df671f332bacf1b
+        url: https://get.opera.com/pub/opera_gx/141.0.6089.56/linux/opera-gx-stable_141.0.6089.56_amd64.deb
+        sha256: de2bcea6a4139618b65922716c4e15aeb8baab34a029bdb097969178b4639168
         x-checker-data:
           is-main-source: true
           type: anitya
