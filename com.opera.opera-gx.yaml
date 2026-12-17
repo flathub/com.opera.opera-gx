@@ -88,8 +88,8 @@ modules:
         dest-filename: opera-gx.deb
         only-arches:
           - x86_64
-        url: https://get.opera.com/pub/opera_gx/138.0.6044.65/linux/opera-gx-stable_138.0.6044.65_amd64.deb
-        sha256: a4f53d7bef9c881ba4a3842186d0e54db9e5e780a670a6bc50f1642b0ce17fe1
+        url: https://get.opera.com/pub/opera_gx/142.0.6098.52/linux/opera-gx-stable_142.0.6098.52_amd64.deb
+        sha256: 6ac5d4bf2807ddc9243989416cf11c8efb5e235a755a82fb49c83b6e0eb13d28
         x-checker-data:
           is-main-source: true
           type: anitya
@@ -107,9 +107,8 @@ modules:
       - install -Dm 644 -t /app/opera-gx/lib_extra libffmpeg.so
     sources:
       - type: archive
-        url: 
-          https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.119.2/0.119.2-linux-x64.zip
-        sha256: 5a2fdc493dbaff1925d8c4d1e960a47a7f3082a26bb77c4c10927f70de090dc0
+        url: https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.122.0/0.122.0-linux-x64.zip
+        sha256: 889b8e83b7efc46b234171bfea8817412bc64cbd2b82d3b24229317fbeee7cbe
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/latest
